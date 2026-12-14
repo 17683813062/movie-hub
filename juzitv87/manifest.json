@@ -1,0 +1,117 @@
+{
+  "id": "org.stremio.juzitv87",
+  "version": "1.0.0",
+  "name": "橘子TV · 实时影视",
+  "description": "零后端、运行时获取：浏览器内复现签名并直连站点 API，点哪集才解析哪集，剧集完整，播放直连 CDN。",
+  "logo": "https://17683813062.github.io/movie-hub/juzitv87/assets/logo.png",
+  "background": "https://17683813062.github.io/movie-hub/juzitv87/assets/background.png",
+  "x-runtime": "juzitv87",
+  "resources": [
+    {
+      "name": "catalog",
+      "types": ["movie", "series"]
+    },
+    {
+      "name": "meta",
+      "types": ["movie", "series"],
+      "idPrefixes": ["juzitv87_"]
+    },
+    {
+      "name": "stream",
+      "types": ["movie", "series"],
+      "idPrefixes": ["juzitv87_"]
+    }
+  ],
+  "types": ["movie", "series"],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "home-movie",
+      "name": "橘子TV · 推荐电影",
+      "extra": [{ "name": "search", "isRequired": false }]
+    },
+    {
+      "type": "movie",
+      "id": "movie-scifi",
+      "name": "科幻片",
+      "xParentChannel": 2,
+      "xChildChannel": 9,
+      "extra": [{ "name": "search", "isRequired": false }]
+    },
+    {
+      "type": "movie",
+      "id": "movie-action",
+      "name": "动作片",
+      "xParentChannel": 2,
+      "xChildChannel": 4,
+      "extra": [{ "name": "search", "isRequired": false }]
+    },
+    {
+      "type": "movie",
+      "id": "movie-love",
+      "name": "爱情片",
+      "xParentChannel": 2,
+      "xChildChannel": 12,
+      "extra": [{ "name": "search", "isRequired": false }]
+    },
+    {
+      "type": "movie",
+      "id": "movie-suspense",
+      "name": "悬疑片",
+      "xParentChannel": 2,
+      "xChildChannel": 21,
+      "extra": [{ "name": "search", "isRequired": false }]
+    },
+    {
+      "type": "series",
+      "id": "home-series",
+      "name": "橘子TV · 推荐剧集",
+      "extra": [{ "name": "search", "isRequired": false }]
+    },
+    {
+      "type": "series",
+      "id": "series-korean",
+      "name": "韩国剧",
+      "xParentChannel": 3,
+      "xChildChannel": 39,
+      "extra": [{ "name": "search", "isRequired": false }]
+    },
+    {
+      "type": "series",
+      "id": "series-cn",
+      "name": "国产剧",
+      "xParentChannel": 3,
+      "xChildChannel": 11,
+      "extra": [{ "name": "search", "isRequired": false }]
+    },
+    {
+      "type": "series",
+      "id": "series-us",
+      "name": "欧美剧",
+      "xParentChannel": 3,
+      "xChildChannel": 38,
+      "extra": [{ "name": "search", "isRequired": false }]
+    },
+    {
+      "type": "movie",
+      "id": "anime-jp",
+      "name": "日韩动漫",
+      "xParentChannel": 8,
+      "xChildChannel": 46,
+      "extra": [{ "name": "search", "isRequired": false }]
+    },
+    {
+      "type": "movie",
+      "id": "variety-cn",
+      "name": "大陆综艺",
+      "xParentChannel": 10,
+      "xChildChannel": 31,
+      "extra": [{ "name": "search", "isRequired": false }]
+    }
+  ],
+  "behaviorHints": {
+    "configurable": false,
+    "adult": false,
+    "p2p": false
+  }
+}
