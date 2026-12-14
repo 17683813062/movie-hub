@@ -6,6 +6,7 @@
   "logo": "https://17683813062.github.io/movie-hub/juzitv87/assets/logo.png",
   "background": "https://17683813062.github.io/movie-hub/juzitv87/assets/background.png",
   "x-runtime": "juzitv87",
+  "x-runtime-url": "runtime.js",
   "resources": [
     {
       "name": "catalog",
